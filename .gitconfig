@@ -1,0 +1,7 @@
+[core]
+	editor = \"D:\\Vscode\\Microsoft VS Code\\bin\\code\" --wait
+[user]
+	email = 1832543957@qq.com
+	name = feng sixuan
+[credential]
+	helper = store
